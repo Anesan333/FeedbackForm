@@ -1,1 +1,1 @@
-# coding-project-template
+# A feedback form using Javascripts
